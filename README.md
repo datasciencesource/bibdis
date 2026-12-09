@@ -10,7 +10,9 @@ Scope: research phases 1–3 only:
 Remote MySQL  --Sqoop-->  HDFS  -->  BIBDIS protect  -->  BIBDIS verify  -->  analytics AUTHORIZED / BLOCKED
 ```
 
-This folder contains the scripts used for the experiments reported in the paper. Running them writes all results to CSV logs in `/bibdis_logs/` (see [Output logs](#output-logs-bibdis_logs)).
+This repository contains the scripts used for the experiments reported in the paper. Running them writes all results to CSV logs in `/bibdis_logs/` (see [Output logs](#output-logs-bibdis_logs)). The complete logs of the reported run are in [`bibdis_logs.tar.gz`](bibdis_logs.tar.gz) (extract with `tar xzf bibdis_logs.tar.gz`).
+
+> The `archive1/` folder contains the original BIBDIS version (unkeyed SHA-256 chain). It is superseded by this version and kept for reference only.
 
 ## Files
 
@@ -134,7 +136,7 @@ Each session writes its own folder:
 
 ## Results of the reported run (9 Dec 2026)
 
-The logs of this run are published separately with the paper.
+All logs of this run are in `bibdis_logs.tar.gz`; the tables below are from `bibdis_logs/analysis/`.
 
 Environment: MacBook Air M4 (16 GB, macOS Tahoe 26.3.1), UTM 4.7.5, Ubuntu 24.04.4 LTS ARM64 VM (4 vCPU, 8 GB RAM, 64 GB disk), Hadoop 2.10.2, Sqoop 1.4.7, Python 3.12.3. 2,250 runs in total.
 
